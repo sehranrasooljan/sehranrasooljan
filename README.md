@@ -23,7 +23,7 @@
 
 ### 🧑‍💻 About me
 
-- 🔭 Working as a **SOC Engineer at Tachyon Security**
+- 🔭 Working as a **SOC Engineer L2 at Tachyon Security**
 - 🛡️ Interested in network detection, IDS/IPS, threat hunting and security automation
 - ☁️ Building with cloud and Linux, and automating the boring parts with Python and Bash
 - 📝 Writing articles on [Medium](https://medium.com/@sehranrasooljan)
